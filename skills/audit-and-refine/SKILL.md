@@ -1,6 +1,6 @@
 ---
 name: audit-and-refine
-description: Audit a repository, a path, or a commit range; explain what it does; and rank what to fix and what to delete. Then apply approved, behavior-preserving cleanups. Use when code needs a deep quality read, or when approved dead code, duplication, or structure should be removed. Do not use when behavior must change, or when you only want a diff reviewed.
+description: Audit a repository, a path, or a commit range; explain what it does; and rank what to fix and what to delete. Then apply approved, behavior-preserving cleanups. Use when code needs a deep quality read, a working directory needs a cleanup assessment, or approved cleanups are ready to apply. Do not use when behavior must change, or when you only want a diff reviewed.
 license: MIT
 ---
 
@@ -14,6 +14,7 @@ Understand first, judge second, delete third, and only with permission.
 - You inherited code and need to know what it does before changing it.
 - Approved dead code, duplication, or structure should be removed.
 - Someone asks what is wrong, what is unused, or what is safe to delete.
+- Finished work may have left unused files or stale outputs in a working directory.
 
 ## When not to use
 
@@ -90,6 +91,8 @@ Before calling code unused, search the whole tree for it, including tests, confi
 A shortcut comment that names its limit is a decision, not a finding, unless the assumed load already crosses it.
 
 ### 8. Plan the cleanup
+
+For a working-directory cleanup assessment, inventory tracked, untracked, and ignored paths in scope. Look for unused files, stale executables and build outputs, superseded copies, and temporary artifacts. Use build and runtime references, evidence that an output can be regenerated, or confirmation of a replacement to judge each candidate. Keep uncertain paths pending review. Report each exact path, the evidence, and what removal could break. Preview the proposed removals and wait for explicit approval before deleting anything.
 
 Separate the report into two lists:
 

@@ -74,7 +74,7 @@ Nine portable skills. The directory name is the skill name you copy or link.
 | Grill Ideas to Specs | `grill-ideas-to-specs` | Turns a vague idea into an approved spec, one question at a time | You know what you want but not how to specify it |
 | Review the Specs | `review-the-specs` | Read-only adversarial review of a spec | A spec looks ready and you want problems found first |
 | Build the Specs | `build-the-specs` | Builds one spec unit by unit: test first, gate, commit, record | You have approved specs and open units |
-| Audit and Refine | `audit-and-refine` | Maps code, ranks defects and debt, applies approved cleanups | Code needs a deep quality read |
+| Audit and Refine | `audit-and-refine` | Ranks defects and debt, assesses working-directory leftovers, applies approved cleanups | Code needs a deep review or finished work left unused files or stale outputs |
 | Test and Verify | `test-and-verify` | Risk matrix, cheapest checks first, labeled evidence | A change needs verification before it is done |
 | Assure Quality | `assure-quality` | Coordinates assess, propose, approve, dispatch, verify, reconcile; never self-approves | A quality pass needs multiple specialists |
 | Diagnose the Bug | `diagnose-the-bug` | Failing signal, bisect, evidence, regression test | Something is broken and the cause is unknown |
@@ -124,6 +124,8 @@ done
 Editing a skill or the baseline updates every host at once. Project `AGENTS.md` files still take precedence. If a host replaces its file (some tools write through their settings UI), delete that path and link it again.
 
 ## Quick start
+
+For a working-directory cleanup assessment, ask Audit and Refine to check tracked, untracked, and ignored paths. It reports exact paths, evidence, and removal risks for unused files, stale executables and build outputs, superseded copies, and temporary artifacts. Removal requires explicit approval.
 
 ```
 You:    I want to add saved searches to the dashboard, but I haven't
