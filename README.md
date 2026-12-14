@@ -77,7 +77,7 @@ Nine portable skills. The directory name is the skill name you copy or link.
 | Audit and Refine | `audit-and-refine` | Ranks defects and debt, assesses working-directory leftovers, applies approved cleanups | Code needs a deep review or finished work left unused files or stale outputs |
 | Test and Verify | `test-and-verify` | Risk matrix, cheapest checks first, labeled evidence | A change needs verification before it is done |
 | Assure Quality | `assure-quality` | Coordinates assess, propose, approve, dispatch, verify, reconcile; never self-approves | A quality pass needs multiple specialists |
-| Diagnose the Bug | `diagnose-the-bug` | Failing signal, bisect, evidence, regression test | Something is broken and the cause is unknown |
+| Diagnose the Bug | `diagnose-the-bug` | Failing signal, bisect, evidence, regression test | Something is broken, or the suspected cause has no failing check yet |
 | Archive the Specs | `archive-the-specs` | Verifies completion, previews the move, archives without overwriting | Every unit is complete and records should be retired |
 | Check Status | `check-status` | Reads Git, specs, approvals, evidence; reports state; changes nothing | You need to know where things stand |
 
@@ -138,7 +138,7 @@ Agent:  [Grill Ideas to Specs]
         C) They get notified when new results match
 ```
 
-The skill asks one question at a time, marks a recommendation, and records the answer. When outcome, boundary, non-goals, failure path, and acceptance are settled, it writes one spec per feature with work units in dependency order. Then it waits for your approval. Next comes review, build, and archive.
+The skill asks one question at a time, marks a recommendation, and records the answer. When outcome, boundary, non-goals, failure path, and acceptance are settled, it writes one spec per feature with work units in dependency order. Then it waits for your approval. Next comes review, build, independent verification, and archive.
 
 ## FAQ
 
