@@ -166,7 +166,7 @@ Stop and report instead of working around any of these:
 
 ### 5. Hand off
 
-When every unit is complete, report the spec as built, with the per-unit evidence and the diff range. Do not archive it, do not push, do not merge, and do not start another spec.
+When every unit is complete, report the spec as built, with the per-unit evidence and the diff range. Before that report, the final integrated gate must have been verified by an agent that did not author the change (Test and Verify). A spec whose units are complete but unverified is not done, and it must not go to Archive the Specs. Do not archive it, do not push, do not merge, and do not start another spec.
 
 ## After an interruption
 
@@ -199,33 +199,7 @@ A unit may depend on a unit in another spec.
 
 ## Evidence
 
-One block per unit, plus a spec summary.
-
-```text
-Spec:        <spec name>
-Unit:        <unit name>
-Acceptance:  <the acceptance statement>
-
-Red:         <command> / exit <code> / <failure line>
-Green:       <command> / exit <code> / <result line>
-Gate:        <exact command> / exit <code> / <exact result line>
-First fail:  <file:line of first failure, or n/a>
-Commit:      HEAD (staged with this unit) | <subject>
-Scope:       <files changed>
-Not covered: <what this unit leaves unproven>
-```
-
-The evidence block is committed with its unit.
-
-The summary and diff range belong to the handoff report, written after the last commit:
-
-```text
-Units:       <complete>/<total> complete, <n> blocked
-Diff range:  <first commit>..<last commit>
-Checkout:    <branch or tag at handoff>
-Platform:    <OS and runtime version>
-Elapsed:     <total wall time for the spec>
-```
+One block per unit, plus a spec summary at handoff. Use the format in `references/EvidenceFormat.md`; read that file before writing the first evidence block. The evidence block is committed with its unit.
 
 ## Output
 

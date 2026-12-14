@@ -1,6 +1,6 @@
 ---
 name: diagnose-the-bug
-description: Find the root cause of a defect or regression with a tight reproduction loop, confirm it with evidence, and leave a failing regression test. Use when something is broken, slow, or regressed and the cause is unknown. Do not use when the cause is already known, when the fix is the job, or when the task is feature work.
+description: Find the root cause of a defect or regression with a tight reproduction loop, confirm it with evidence, and leave a failing regression test. Use when something is broken, slow, or regressed and the cause is unknown, or the cause is suspected but no failing check proves it yet. Do not use when the cause is proven, a failing check already covers it, and the fix is the job, or when the task is feature work.
 license: MIT
 ---
 
@@ -13,10 +13,11 @@ Find the cause. Leave the fix to someone who can be reviewed.
 - Something fails, crashes, hangs, or returns a wrong result, and the cause is unknown.
 - A regression appeared and the change that caused it is unclear.
 - A report arrives that nobody can reproduce yet.
+- The cause is suspected or believed known, but nothing fails yet to prove it. Diagnose to get the failing signal and the regression test, then hand the fix to a spec unit.
 
 ## When not to use
 
-- The cause is known and the fix is the job. Write the spec unit and build it.
+- The cause is proven, a failing check already covers it, and the fix is the job. Write the spec unit and build it.
 - The task is new behavior. That is feature work.
 - The user wants a workaround shipped now. State that the cause stays unknown and record the debt explicitly.
 

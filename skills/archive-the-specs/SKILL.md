@@ -103,6 +103,7 @@ Untouched:   <everything else>
 - Never overwrite, merge, or "tidy" an existing archive entry.
 - Never archive a spec that another spec still depends on.
 - Never hide a missing verification behind a summary.
+- If the same agent built the work, the verification in the table must come from a different agent or a separate session. If that is impossible, label it "verified by author" in the preview and ask the operator to accept that limitation before moving anything.
 - Never let the archive location become an active instruction set. Retired records are history, not work to do.
 - Stop and ask when the destination, ownership, or approval is unclear.
 

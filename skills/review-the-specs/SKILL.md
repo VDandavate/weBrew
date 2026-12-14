@@ -40,6 +40,7 @@ If you authored the plan, say so and mark every finding as lower confidence.
 - Ask about gaps you cannot resolve from the text instead of assuming.
 - Never soften a finding to be agreeable, and never inflate one to look thorough.
 - If the plan is sound, say so plainly and stop.
+- On a re-review, start from the previous findings. Confirm each one closed or still open, and review only the changed text plus its effects. At most two review rounds per plan revision. After a second not-ready verdict, stop and ask the operator whether to replan instead of reviewing again.
 
 ## Process
 
@@ -53,7 +54,7 @@ If you authored the plan, say so and mark every finding as lower confidence.
 8. Check risk. Trust boundaries, destructive operations, secrets, personal data, irreversible migrations, third-party availability.
 9. Check ownership. Name who is responsible for each unit and who reviews it. Self-review is not review.
 10. Write the findings. Sort by severity. For each: what, where, why it matters, what to do.
-11. Give a verdict: ready, ready with changes, or not ready.
+11. Give a verdict: ready, ready with notes, ready with changes, or not ready. "Ready with notes" means no P0 or P1 findings; P2 and P3 notes ride along and building may proceed without another round.
 
 ## Output
 

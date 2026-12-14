@@ -91,7 +91,7 @@ Copy or symlink the skill directories you want into your host's skill directory.
 | All nine | `cp -R skills/*/ <your-host-skill-directory>/` |
 | Link instead | `ln -s "$PWD/skills/<name>" <your-host-skill-directory>/<name>` |
 
-Confirm discovery by listing what the host reports. A skill that loads without a description has a malformed metadata block.
+Confirm discovery before relying on any skill: restart the host if it caches its skill list, then list what the host reports and check that all nine names from the table above appear. A skill that loads without a description has a malformed metadata block. A name that is missing means the copy or link did not land in that host's skills directory; fix the link and restart the host before starting work.
 
 ### Global baseline and host paths
 

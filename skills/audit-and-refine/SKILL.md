@@ -1,6 +1,6 @@
 ---
 name: audit-and-refine
-description: Audit a repository, a path, or a commit range; explain what it does; and rank what to fix and what to delete. Then apply approved, behavior-preserving cleanups. Use when code needs a deep quality read, a working directory needs a cleanup assessment, or approved cleanups are ready to apply. Do not use when behavior must change, or when you only want a diff reviewed.
+description: Audit a repository, a path, or a commit range; explain what it does; and rank what to fix and what to delete. Then apply approved, behavior-preserving cleanups. Use when code needs a deep quality read, a working directory needs a cleanup assessment, or approved cleanups are ready to apply. Do not use when behavior must change, when you only want a diff reviewed, or when you want a one-shot plain-English audit with no ranked fix and delete lists and no approval-gated cleanup phase; a lighter audit skill such as ponytail-audit fits that job better.
 license: MIT
 ---
 
@@ -21,6 +21,7 @@ Understand first, judge second, delete third, and only with permission.
 - Behavior must change. Bugs and features belong to a spec and to Build the Specs.
 - You only want one commit reviewed. Read the diff directly; this skill reads whole areas.
 - You want a test plan executed. Use Test and Verify.
+- You want a one-shot plain-English audit only, with no ranked fix and delete lists and no approval-gated cleanup phase. A lighter audit skill, such as ponytail-audit, fits that job; this skill is for the deep read plus ranked report plus approved cleanup.
 - Nobody has approved any cleanup yet. The audit phase still applies; the refine phase does not.
 
 ## Permissions

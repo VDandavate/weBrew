@@ -53,6 +53,17 @@ May write documentation. Never writes production code. Writes only after explici
 7. On approval, write the agreed requirements and plan where the project keeps its documentation, in the project's existing format.
 8. Stop. Hand off to Review the Specs, or to the build controller if the project has one.
 
+## Acceptance checklist
+
+Before asking for approval, check every acceptance statement:
+
+- It names an observable result, not an opinion or a quality adjective.
+- It names the input or condition, the expected result, and a pass or fail threshold.
+- It covers the failure case, not only the happy path.
+- A different person, from the records alone, could check it and reach the same answer.
+
+An acceptance statement that fails any check is a recorded gap. Fix it or name it in the open gaps.
+
 ## Output
 
 - The agreed outcome in plain language.

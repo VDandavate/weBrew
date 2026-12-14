@@ -84,6 +84,8 @@ Send the verification batch to Test and Verify, run by an agent that did not aut
 
 Reject a verification that names no command or quotes no result line.
 
+Verification closes a batch. It runs before any archival of the records it covers, never after. Records with an open or missing verification stay active.
+
 ### 7. Reconcile
 
 Merge the reports into one picture:
