@@ -63,7 +63,7 @@ Trust model:
 - No self-approval. A reviewer is a different agent from the author wherever the host allows it. A skill never approves its own output.
 - Explicit staging. Commits stage named paths. No skill uses `git add -A` or `git add .`.
 - No hidden pushes. Skills may commit on a branch. Merge, push, tag, release, and archival stay with the operator.
-- Honest evidence. Confirmed, suspected, and unverified findings are labeled separately. Findings ranked P0 to P3.
+- Honest evidence. Confirmed, suspected, and unverified findings are labeled separately. Chat findings are ranked `High:`, `Medium:`, or `Low:` in plain words. Saved review records keep P0 to P3.
 
 ## What
 
@@ -95,7 +95,7 @@ Confirm discovery before relying on any skill: restart the host if it caches its
 
 ### Global baseline and host paths
 
-`skills/AGENTS.md` holds defaults that apply to every project: naming, rule-file discovery, git authorization, data safety. Each host reads one user-level instruction file and one user-level skills directory.
+`skills/AGENTS.md` holds defaults that apply to every project: naming, rule-file discovery, git authorization, data safety, plain labelled replies. Each host reads one user-level instruction file and one user-level skills directory.
 
 | Host | Instructions | Skills |
 |---|---|---|

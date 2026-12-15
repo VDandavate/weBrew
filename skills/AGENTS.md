@@ -48,9 +48,13 @@ Apply these defaults across projects. Follow applicable repository instructions 
 - After verification and explicit approval, `archive-the-specs` may move a newly completed feature directory from the active specifications directory to an unused location in the archive. Never overwrite or modify an existing archive entry. The new entry becomes read-only after archival.
 
 ## Communication
-- Write plainly and concisely. Use short sentences, clear headings, and copy-ready output. Avoid em dashes and inflated language.
-- State what changed, what was verified, what was not verified, and any blockers or remaining work. Do not claim success prematurely.
-- End implementation reports with a short numbered next-action list identifying specific files, changes, and reasons, when actions remain. Do not invent actions merely to satisfy the format.
+- Reply in labelled lines, no intro or closing paragraph. Order: first heading (`Done`, `Plan`, `Found`, `Understood`, `Status`, `Mistake`, `Blocked`), `Checked`, then `Need from you` last, always, even `Nothing.`
+- Add an own heading only when needed: `Preview` before `Checked`, `Not checked` and `Risk` after `Checked`.
+- Plain words first, short sentences. Exact names, file paths, commands, and results after the plain words, on the same line or listed under that heading.
+- Lists: count or summary first, then bullets, one item per bullet. Findings bullets start `High:`, `Medium:`, or `Low:`.
+- Choices are numbered under `Need from you`. Mark `(recommended)` only when you have a view.
+- Put certainty, mistakes, and blockers in the first line.
+- Skills that save records keep their saved format. Chat replies use this shape.
 
 ## Quality workflow safeguards
 
