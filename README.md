@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <b>Nine portable Agent Skills for the software lifecycle.</b><br/>
+  <b>Ten portable Agent Skills for the software lifecycle.</b><br/>
   From a rough idea to reviewed, verified, archived delivery.
 </p>
 
 <p align="center">
   <img src="assets/brand/badges/license.shields.svg" alt="license: MIT" />
-  <img src="assets/brand/badges/skills9.shields.svg" alt="skills: 9" />
+  <img src="assets/brand/badges/skills10.shields.svg" alt="skills: 10" />
   <img src="assets/brand/badges/format.shields.svg" alt="format: Agent Skills" />
   <img src="assets/brand/badges/version.shields.svg" alt="version: 0.1.0" />
   <br/>
@@ -49,12 +49,12 @@ Each task runs through phases.
 
 | Phase | Skills | What you get |
 |---|---|---|
-| Specify | Grill Ideas to Specs, Review the Specs | An approved spec with work units |
+| Specify | Challenge My Thinking, Grill Ideas to Specs, Review the Specs | An approved spec with work units |
 | Build | Build the Specs | Built units, tested and committed |
 | Assure | Audit and Refine, Test and Verify, Assure Quality | Ranked findings and independent verification |
 | Deliver | Archive the Specs | Records archived without overwriting |
 
-The Assure phase repeats until you are satisfied. Diagnose the Bug when something breaks. Check Status when you need to know where things stand.
+The Assure phase repeats until you are satisfied. Diagnose the Bug when something breaks. Check Status when you need to know where things stand. Challenge My Thinking sits before Specify: reach for it when a decision feels settled but its framing is untested.
 
 Trust model:
 
@@ -67,10 +67,11 @@ Trust model:
 
 ## What
 
-Nine portable skills. The directory name is the skill name you copy or link.
+Ten portable skills. The directory name is the skill name you copy or link.
 
 | Skill | Skill name | Does | Reach for it when |
 |---|---|---|---|
+| Challenge My Thinking | `challenge-my-thinking` | Tests assumptions and counterarguments, compares alternatives including doing nothing, and recommends a course; never decides for you | You want pushback, not agreement, before committing to a costly or hard-to-reverse decision |
 | Grill Ideas to Specs | `grill-ideas-to-specs` | Turns a vague idea into an approved spec, one question at a time | You know what you want but not how to specify it |
 | Review the Specs | `review-the-specs` | Read-only adversarial review of a spec | A spec looks ready and you want problems found first |
 | Build the Specs | `build-the-specs` | Builds one spec unit by unit: test first, gate, commit, record | You have approved specs and open units |
@@ -88,10 +89,10 @@ Copy or symlink the skill directories you want into your host's skill directory.
 | Scope | Command |
 |---|---|
 | One skill | `cp -R skills/<name> <your-host-skill-directory>/` |
-| All nine | `cp -R skills/*/ <your-host-skill-directory>/` |
+| All ten | `cp -R skills/*/ <your-host-skill-directory>/` |
 | Link instead | `ln -s "$PWD/skills/<name>" <your-host-skill-directory>/<name>` |
 
-Confirm discovery before relying on any skill: restart the host if it caches its skill list, then list what the host reports and check that all nine names from the table above appear. A skill that loads without a description has a malformed metadata block. A name that is missing means the copy or link did not land in that host's skills directory; fix the link and restart the host before starting work.
+Confirm discovery before relying on any skill: restart the host if it caches its skill list, then list what the host reports and check that all ten names from the table above appear. A skill that loads without a description has a malformed metadata block. A name that is missing means the copy or link did not land in that host's skills directory; fix the link and restart the host before starting work.
 
 ### Global baseline and host paths
 
@@ -142,7 +143,7 @@ The skill asks one question at a time, marks a recommendation, and records the a
 
 ## FAQ
 
-**Do I need all nine?** No. Each skill stands alone. Most start with Grill Ideas to Specs plus Build the Specs.
+**Do I need all ten?** No. Each skill stands alone. Most start with Grill Ideas to Specs plus Build the Specs.
 
 **Two specs at once?** Only if units do not share files. Build the Specs refuses collisions.
 
