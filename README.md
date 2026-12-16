@@ -13,7 +13,7 @@
   <img src="assets/brand/badges/license.shields.svg" alt="license: MIT" />
   <img src="assets/brand/badges/skills10.shields.svg" alt="skills: 10" />
   <img src="assets/brand/badges/format.shields.svg" alt="format: Agent Skills" />
-  <img src="assets/brand/badges/version.shields.svg" alt="version: 0.1.0" />
+  <img src="assets/brand/badges/version.shields.svg" alt="version: 0.2.0" />
   <br/>
   <img src="assets/brand/badges/portable.shields.svg" alt="portable: yes" />
 </p>
@@ -158,6 +158,6 @@ Skill set is original work.
 
 MIT: see [`LICENSE`](LICENSE).
 
-Version 0.1.0.
+Version 0.2.0.
 
 <p align="center"><a href="#webrew">Back to top</a></p>
