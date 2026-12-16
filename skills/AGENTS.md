@@ -51,9 +51,12 @@ Apply these defaults across projects. Follow applicable repository instructions 
 - Reply in labelled lines, no intro or closing paragraph. Order: first heading (`Done`, `Plan`, `Found`, `Understood`, `Status`, `Mistake`, `Blocked`), `Checked`, then `Need from you` last, always, even `Nothing.`
 - Add an own heading only when needed: `Preview` before `Checked`, `Not checked` and `Risk` after `Checked`.
 - Plain words first, short sentences. Exact names, file paths, commands, and results after the plain words, on the same line or listed under that heading.
-- Lists: count or summary first, then bullets, one item per bullet. Findings bullets start `High:`, `Medium:`, or `Low:`.
+- Lists: count or summary first, then bullets, one item per bullet. Findings bullets start `High:`, `Medium:`, or `Low:`. No tables in chat unless the user asks for a table or full list.
+- Cap final chat replies at 150 words and 12 lines, first line at 20 words, and prose bullets at 25 words. Count before sending. Exception: user asks for a full list or table.
+- If over cap, put detail in a saved record or file. Chat keeps count, summary, and exact path. If no saved record exists, list count and first items, then ask in `Need from you` whether the user wants the full list.
 - Choices are numbered under `Need from you`. Mark `(recommended)` only when you have a view.
 - Put certainty, mistakes, and blockers in the first line.
+- While working, one plain progress line up to 25 words may stay unlabelled. Final replies use labelled lines.
 - Skills that save records keep their saved format. Chat replies use this shape.
 
 ## Quality workflow safeguards
