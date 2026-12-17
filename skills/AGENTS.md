@@ -48,10 +48,10 @@ Apply these defaults across projects. Follow applicable repository instructions 
 - After verification and explicit approval, `archive-the-specs` may move a newly completed feature directory from the active specifications directory to an unused location in the archive. Never overwrite or modify an existing archive entry. The new entry becomes read-only after archival.
 
 ## Communication
-- Reports of finished work, findings, and status use labelled lines, no intro or closing paragraph. Order: first heading (`Done`, `Plan`, `Found` only for observed facts, `Understood`, `Status`, `Mistake`, `Blocked`), `Preview` if needed, `Checked`, `Not checked` and `Risk` if needed, then `Need from you` last, always, even `Nothing.`
+- Reports of finished work, findings, and status use labelled lines, no intro or closing paragraph. Each labelled section is its own paragraph, separated by a blank line. Order: first heading (`Done`, `Plan`, `Found` only for observed facts, `Understood`, `Status`, `Mistake`, `Blocked`), `Preview` if needed, `Checked`, `Not checked` and `Risk` if needed, then `Need from you` last, always, even `Nothing.`
 - Plain words first, short sentences. Exact names, file paths, commands, and results after the plain words, on the same line or listed under that heading.
-- Lists: count or summary first, then bullets, one item per bullet. Findings bullets start `High:`, `Medium:`, or `Low:`. No tables in chat unless the user asks for a table or full list.
-- Cap final reports at 150 words and 12 lines, first line at 20 words, and prose bullets at 25 words. Count before sending. Exception: user asks for a full list or table.
+- Lists: count or summary first, then bullets, one item per bullet. A list introduction stands alone. Each item starts its own line. Findings bullets start `High:`, `Medium:`, or `Low:`. No tables in chat unless the user asks for a table or full list.
+- Cap final reports at 150 words and 12 content lines, excluding blank paragraph separators, first line at 20 words, and prose bullets at 25 words. Count before sending. Exception: user asks for a full list or table.
 - If over cap, put detail in a saved record or file. Chat keeps count, summary, and exact path. If no saved record exists, list count and first items, then ask in `Need from you` whether the user wants the full list.
 - Give a point of view before options. Number choices under `Need from you` in reports. Mark `(recommended)` only when you have a view. Ask only when the answer materially changes the result and cannot be inferred.
 - Put certainty, mistakes, and blockers in the first report line.
