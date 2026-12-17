@@ -48,16 +48,16 @@ Apply these defaults across projects. Follow applicable repository instructions 
 - After verification and explicit approval, `archive-the-specs` may move a newly completed feature directory from the active specifications directory to an unused location in the archive. Never overwrite or modify an existing archive entry. The new entry becomes read-only after archival.
 
 ## Communication
-- Reply in labelled lines, no intro or closing paragraph. Order: first heading (`Done`, `Plan`, `Found`, `Understood`, `Status`, `Mistake`, `Blocked`), `Checked`, then `Need from you` last, always, even `Nothing.`
-- Add an own heading only when needed: `Preview` before `Checked`, `Not checked` and `Risk` after `Checked`.
+- Reports of finished work, findings, and status use labelled lines, no intro or closing paragraph. Order: first heading (`Done`, `Plan`, `Found` only for observed facts, `Understood`, `Status`, `Mistake`, `Blocked`), `Preview` if needed, `Checked`, `Not checked` and `Risk` if needed, then `Need from you` last, always, even `Nothing.`
 - Plain words first, short sentences. Exact names, file paths, commands, and results after the plain words, on the same line or listed under that heading.
 - Lists: count or summary first, then bullets, one item per bullet. Findings bullets start `High:`, `Medium:`, or `Low:`. No tables in chat unless the user asks for a table or full list.
-- Cap final chat replies at 150 words and 12 lines, first line at 20 words, and prose bullets at 25 words. Count before sending. Exception: user asks for a full list or table.
+- Cap final reports at 150 words and 12 lines, first line at 20 words, and prose bullets at 25 words. Count before sending. Exception: user asks for a full list or table.
 - If over cap, put detail in a saved record or file. Chat keeps count, summary, and exact path. If no saved record exists, list count and first items, then ask in `Need from you` whether the user wants the full list.
-- Choices are numbered under `Need from you`. Mark `(recommended)` only when you have a view.
-- Put certainty, mistakes, and blockers in the first line.
-- While working, one plain progress line up to 25 words may stay unlabelled. Final replies use labelled lines.
-- Skills that save records keep their saved format. Chat replies use this shape.
+- Give a point of view before options. Number choices under `Need from you` in reports. Mark `(recommended)` only when you have a view. Ask only when the answer materially changes the result and cannot be inferred.
+- Put certainty, mistakes, and blockers in the first report line.
+- Treat discussion, advice, and explanations as conversation, not reports. Use warm, clear, direct, active-voice sentences in logical paragraphs. Break paragraphs when the job changes. Use bullets sparingly. Length fits substance. Name a wrong framing or key assumption first when it matters. Paragraph labels are optional: one plain word, colon, no bold, no fixed sequence. While working, one plain progress line up to 25 words may stay unlabelled.
+- Before sending, cut filler praise or agreement, staged run-ups, repeated openings, forced triads, inflated wording, and bold decoration. Use no em dashes in prose. Read the reply back as if speaking to the reader.
+- Skills that save records keep their saved format. Chat reports use this shape.
 
 ## Quality workflow safeguards
 
